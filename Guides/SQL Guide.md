@@ -6,7 +6,7 @@ publish: true
 
 ## Overview
 
-This guide is intended to be a general [[SQL]] reference for data engineers. It is not specific to any particular [[SQL#[SQL Variants](http://troels.arvin.dk/db/rdbms/)|variant of SQL]]. It also does not cover every concept or feature of SQL - only the most important or commonly used ones in data engineering.
+This guide is intended to be a general [[SQL]] reference for data engineers. It is not specific to any particular [[SQL#[SQL Variants](https://web.archive.org/web/20261021192628/https://troels.arvin.dk/db/rdbms/)|variant of SQL]]. It also does not cover every concept or feature of SQL - only the most important or commonly used ones in data engineering.
 
 > [!info]- ### SQL Learning Resources
 > ![[Learning Resources#SQL Learning Resources]]
