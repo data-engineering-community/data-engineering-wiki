@@ -15,7 +15,7 @@ A table of cloud services commonly used in data engineering and their equivalent
 | [Amazon EFS](https://aws.amazon.com/efs/) | [Azure Files](https://azure.microsoft.com/en-us/products/storage/files/) | [Filestore](https://cloud.google.com/filestore/) |
 ||
 |---| **DATABASES** |---|
-| [[Amazon RDS]] | [Azure SQL Databse](https://azure.microsoft.com/en-us/products/azure-sql/database/) | [Cloud SQL](https://cloud.google.com/sql/) |
+| [[Amazon RDS]] | [Azure SQL Database](https://azure.microsoft.com/en-us/products/azure-sql/database/) | [Cloud SQL](https://cloud.google.com/sql/) |
 | [[Amazon Aurora]] | [Azure Cosmos DB](https://azure.microsoft.com/en-us/products/cosmos-db/) | [Cloud Spanner](https://cloud.google.com/spanner/) | 
 | [[Amazon Redshift]] | [[Azure Synapse Analytics]] | [[Google BigQuery]] |
 ||
