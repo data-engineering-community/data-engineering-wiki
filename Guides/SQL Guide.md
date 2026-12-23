@@ -93,7 +93,7 @@ FROM table_2
 ---
 ### Filtering Data
 
-> Filtering data with SQL is useful for returning desired reults from a dataset or table. Filtering can be accomplsihed with the `WHERE` clause.
+> Filtering data with SQL is useful for returning desired results from a dataset or table. Filtering can be accomplsihed with the `WHERE` clause.
 
 **Examples:**
 
@@ -141,7 +141,7 @@ WHERE City LIKE '%ar%'
 
 >> Paris, Barcelona, Jakarta
 
-# the '_' wildcard can also be used in conjuction with '%' to find a single value
+# the '_' wildcard can also be used in conjunction with '%' to find a single value
 # this will return rows where 'a' has to be the second character and the rest of the characters can be anything
 
 SELECT *
@@ -260,7 +260,7 @@ Other basic aggregate functions include:
 * `MIN()` – returns the minimum value in a set
 * `SUM()` – returns the sum of all or distinct values in a set
 
-Note that aggregate functions do not work within in a `WHERE` clause due to the order of evaluation of clauses. Instead, `GROUP BY` and `HAVING` clases are used in place of a `WHERE` clause.
+Note that aggregate functions do not work within in a `WHERE` clause due to the order of evaluation of clauses. Instead, `GROUP BY` and `HAVING` clauses are used in place of a `WHERE` clause.
 
 ---
 
